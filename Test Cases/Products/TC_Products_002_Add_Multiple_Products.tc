@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Products_002_Add_Multiple_Products</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4945bc86-9bec-48d4-a2d2-e49be6d43573</testCaseGuid>
+</TestCaseEntity>

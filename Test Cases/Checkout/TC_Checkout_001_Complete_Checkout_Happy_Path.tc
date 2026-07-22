@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Checkout_001_Complete_Checkout_Happy_Path</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e319e1c6-b2e7-4543-96de-9ebcf488874e</testCaseGuid>
+</TestCaseEntity>

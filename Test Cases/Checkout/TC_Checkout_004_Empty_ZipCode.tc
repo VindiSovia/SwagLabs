@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Checkout_004_Empty_ZipCode</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>905cd88f-e02d-47c9-917a-4bf7078cd99b</testCaseGuid>
+</TestCaseEntity>
